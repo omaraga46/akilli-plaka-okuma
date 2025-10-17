@@ -1,0 +1,155 @@
+╔════════════════════════════════════════════════════════════════╗
+║                                                                ║
+║     🚗 AKILLI PLAKA OKUMA SİSTEMİ - HIZLI BAŞLANGIÇ           ║
+║                                                                ║
+╚════════════════════════════════════════════════════════════════╝
+
+📌 ADIM 1: KURULUM
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Windows kullanıcıları:
+  ➜ Çift tıklayın: kurulum.bat
+
+Linux/Mac kullanıcıları:
+  ➜ Terminal'de çalıştırın: ./kurulum.sh
+
+⏱ Kurulum süresi: 5-10 dakika
+💾 Gereken alan: ~2 GB
+🌐 İnternet: Gerekli (sadece ilk kurulumda)
+
+
+📌 ADIM 2: ÇALIŞTIRMA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Windows kullanıcıları:
+  ➜ Çift tıklayın: calistir.bat
+
+Linux/Mac kullanıcıları:
+  ➜ Terminal'de çalıştırın: ./calistir.sh
+
+
+📌 ADIM 3: KAMERA BAĞLANTISI
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. GUI açıldığında "RTSP URL" alanına kamera adresinizi girin
+
+   Örnek formatlar:
+   ✓ rtsp://192.168.1.100:554/stream1
+   ✓ rtsp://admin:12345@192.168.1.100:554/stream1
+   ✓ rtsp://169.254.23.108:554/avstream/channel=1/stream=0.sdp
+
+2. "Okul/Kurum Adı" alanına kurumunuzun adını girin
+   
+   Örnek: ahmet_yesevi_okulu
+   
+   ⚠ Türkçe karakter kullanmayın!
+   ⚠ Boşluk yerine alt çizgi (_) kullanın!
+
+3. "▶ BAŞLAT" butonuna tıklayın
+
+
+📌 RTSP KAMERA ADRESİ BULAMIYORUM?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔍 Yöntem 1: Kamera Web Arayüzü
+   1. Tarayıcıda kamera IP'sine gidin (örn: http://192.168.1.100)
+   2. Kullanıcı adı ve şifre ile giriş yapın
+   3. Ayarlar > Ağ > RTSP bölümünü bulun
+
+🔍 Yöntem 2: VLC ile Test
+   1. VLC Media Player açın
+   2. Medya > Ağ Akışını Aç
+   3. RTSP adresini deneyin
+   4. Görüntü gelirse doğrudur!
+
+🔍 Yöntem 3: Marka Bazlı
+   
+   Hikvision:
+   rtsp://admin:12345@192.168.1.64:554/Streaming/Channels/101
+   
+   Dahua:
+   rtsp://admin:admin@192.168.1.108:554/cam/realmonitor?channel=1&subtype=0
+   
+   TP-Link:
+   rtsp://admin:admin@192.168.1.100:554/stream1
+
+
+📌 SORUN GİDERME
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+❌ "Python bulunamadı" hatası
+   ➜ Python 3.8+ yükleyin: https://www.python.org/downloads/
+
+❌ "Kamera bağlantısı kurulamadı" hatası
+   ➜ RTSP URL'ini kontrol edin
+   ➜ Kameranın açık ve erişilebilir olduğundan emin olun
+   ➜ Kullanıcı adı ve şifreyi kontrol edin
+
+❌ "ModuleNotFoundError" hatası
+   ➜ kurulum.bat veya kurulum.sh dosyasını tekrar çalıştırın
+
+❌ Plakalar yanlış okunuyor
+   ➜ Kamera açısını ayarlayın (30-45 derece ideal)
+   ➜ Aydınlatmayı iyileştirin
+   ➜ Kamera çözünürlüğünü artırın (720p önerilir)
+
+❌ Program yavaş çalışıyor
+   ➜ Kamera çözünürlüğünü düşürün
+   ➜ config.py dosyasında FRAME_SKIP = 2 yapın
+   ➜ Arka plan programlarını kapatın
+
+
+📌 KAYITLAR NEREDE?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📁 Konum: data/ klasörü
+📄 Format: okul_adi.csv
+🔧 Açma: Excel, Notepad veya herhangi bir CSV okuyucu
+
+Örnek:
+  data/
+    ├── genel.csv
+    ├── ahmet_yesevi_okulu.csv
+    └── site_a_blok.csv
+
+
+📌 DETAYLI BİLGİ
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📖 README.md - Genel bilgiler ve özellikler
+📖 KULLANIM_KILAVUZU.md - Detaylı kullanım kılavuzu
+⚙️ config.py - Gelişmiş ayarlar
+
+
+📌 TEST MODU
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Gerçek kamera olmadan test etmek için:
+
+  python test_camera_simulator.py
+
+Bu komut sahte plaka görüntüleri oluşturur.
+
+
+📌 İLETİŞİM
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Sorularınız için:
+  📧 E-posta: destek@example.com
+  🐛 Hata bildirimi: Issue açın (GitHub)
+  📝 Dokümantasyon: README.md ve KULLANIM_KILAVUZU.md
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💡 İPUCU: İlk çalıştırmada modellerin indirilmesi 5-10 dakika sürebilir!
+
+🔒 GÜVENLİK: RTSP şifrelerinizi güvenli tutun!
+
+📈 PERFORMANS: 720p çözünürlük ve iyi aydınlatma önerilir!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Başarılar! 🚀
+
+

@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Sanal ortamlar
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Proje özel
+data/*.csv
+!data/.gitkeep
+models/*.pt
+models/*.pth
+models/*.onnx
+!models/.gitkeep
+*.log
+*.wav
+
+# Test dosyaları
+test_video.mp4
+test_images/
+
+# Geçici dosyalar
+*.tmp
+*.temp
+.cache/
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# EasyOCR modelleri
+.EasyOCR/
+
+# PyTorch cache
+.torch/
+
+

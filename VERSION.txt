@@ -1,0 +1,114 @@
+╔════════════════════════════════════════════════════════════════╗
+║                                                                ║
+║     🚗 AKILLI PLAKA OKUMA SİSTEMİ                             ║
+║                                                                ║
+╚════════════════════════════════════════════════════════════════╝
+
+Versiyon: 1.0.0
+Tarih: Ocak 2024
+Durum: Kararlı (Stable)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+TEKNOLOJILER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Python 3.8+
+• OpenCV 4.8.1
+• YOLOv8 (Ultralytics)
+• EasyOCR 1.7.1
+• Tkinter (GUI)
+• Pandas 2.1.4
+• PyTorch 2.1.2
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ÖZELLİKLER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ RTSP IP Kamera Desteği
+✅ Gerçek Zamanlı Plaka Tespiti (YOLO)
+✅ Türkçe Karakter Destekli OCR
+✅ Tarih-Saat Damgalı CSV Kayıt
+✅ Modern Tkinter GUI
+✅ Düşük Donanım Optimizasyonu
+✅ Çoklu Kurum/Okul Desteği
+✅ Tekrarlı Okuma Engelleme
+✅ Gerçek Zamanlı İstatistikler
+✅ FPS Göstergesi
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SİSTEM GEREKSİNİMLERİ
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Minimum:
+  • İşlemci: Intel i3 veya eşdeğeri
+  • RAM: 4 GB
+  • Depolama: 2 GB boş alan
+  • OS: Windows 10/11, Ubuntu 18.04+
+
+Önerilen:
+  • İşlemci: Intel i5 veya üzeri
+  • RAM: 8 GB
+  • GPU: NVIDIA (opsiyonel)
+  • OS: Windows 11, Ubuntu 20.04+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+VERSIYON GEÇMİŞİ
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+v1.0.0 (Ocak 2024)
+──────────────────
+  ✨ İlk kararlı sürüm
+  ✨ Temel plaka okuma sistemi
+  ✨ RTSP kamera entegrasyonu
+  ✨ YOLO ve EasyOCR entegrasyonu
+  ✨ Tkinter GUI arayüzü
+  ✨ CSV kayıt sistemi
+  ✨ Tekrarlı okuma engelleme
+  ✨ İstatistik modülü
+  ✨ Test kamera simülatörü
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+GELECEKTEKİ PLANLAR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+v1.1.0 (Planlanan)
+  🔮 PostgreSQL/MySQL desteği
+  🔮 Çoklu kamera desteği
+  🔮 Kara/Beyaz liste özelliği
+  🔮 E-posta bildirimleri
+  🔮 Web yönetim paneli
+
+v1.2.0 (Planlanan)
+  🔮 Mobil uygulama
+  🔮 Bulut depolama
+  🔮 Gelişmiş raporlama
+  🔮 API desteği
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+LİSANS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+MIT License
+Copyright (c) 2024 Akıllı Plaka Okuma Sistemi
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+TEŞEKKÜRLER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Ultralytics (YOLO)
+• JaidedAI (EasyOCR)
+• OpenCV Ekibi
+• Python Topluluğu
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+İYİ KULANIMLAR! 🚀
+
+
